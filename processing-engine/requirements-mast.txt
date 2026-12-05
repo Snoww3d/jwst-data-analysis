@@ -12,7 +12,7 @@ pandas==2.3.3
 
 # Astronomy libraries (search + download only)
 astropy==6.1.7
-astroquery==0.4.11
+astroquery==0.4.12
 
 # Caching
 cachetools>=7.2.1,<8.0.0
