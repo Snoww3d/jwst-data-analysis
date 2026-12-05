@@ -49,7 +49,7 @@ pyjwt==2.15.1
 # raises outright. Verified in the dev container before removing it. Nothing
 # imported passlib yet, so the ADR-0001 auth work starts on bcrypt's own API
 # (hashpw/checkpw/gensalt) rather than on a dead wrapper pinned to a 2022 bcrypt.
-bcrypt==5.0.0
+bcrypt==5.1.0
 
 # NOTE: test/lint tooling (pytest, pytest-asyncio, pytest-cov, httpx, ruff) lives
 # in requirements-dev.txt — production images must not ship test runners. (#1468)
